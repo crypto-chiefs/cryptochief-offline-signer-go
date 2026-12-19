@@ -4,7 +4,7 @@
 
 //go:build !amd64 || purego || !gc
 
-package sha3
+package keccak
 
 import "math/bits"
 
