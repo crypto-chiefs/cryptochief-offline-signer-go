@@ -4,7 +4,7 @@
 
 //go:build amd64 && !purego && gc
 
-package sha3
+package keccak
 
 // This function is implemented in keccakf_amd64.s.
 
